@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>กดตรงนี้</title>
+<style>
+  body {
+    text-align: center;
+    background: #ffe6eb;
+    font-family: sans-serif;
+    padding-top: 100px;
+  }
+  button {
+    padding: 15px 30px;
+      font-size: 20px;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+ 
+  }
+button:hover {
+  background: #ff1f4b;
+  transform: scale(1.1);
+} 
+
+</style>
+</head>
+
+<body>
+
+<h1>เวฟมีอะไรจะให้</h1>
+<p>กดตรงนี้สิ</p>
+
+<button onclick="goNext()">กดเลย</button>
+
+<audio id="bgmusic" src="music.mp3"></audio>
+
+<script>
+function goNext() {
+  var music = document.getElementById("bgmusic");
+  music.play();
+  setTimeout(function() {
+    window.location.href = "page2.html";
+  }, 1000);
+}
+</script>
+
+</body>
+</html>
